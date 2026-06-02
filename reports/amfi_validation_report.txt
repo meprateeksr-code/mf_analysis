@@ -1,0 +1,11 @@
+
+AMFI VALIDATION REPORT
+----------------------
+
+Total AMFI codes in fund_master : 40
+Total codes in NAV history      : 5
+Matched codes                   : 5
+Missing codes                   : 35
+
+Sample Missing Codes:
+['101207', '119095', '149323', '119552', '120504', '120505', '100016', '149322', '148567', '148569']
